@@ -11,6 +11,7 @@ app.use(express.json());
 
 // routes
 app.use("/users", require("./routes/user.routes"));
+app.use("/reviews",require("./routes/review.routes"))
 
 // test route
 app.get("/", (req, res) => {
